@@ -1,0 +1,2706 @@
+{
+  "scope": "fresh simulation scenarios, post-development hypothesis",
+  "procedure": "20,000 scene-level paired bootstrap draws, seed means within scene; simultaneous intervals use Bonferroni family of three endpoints times three delays",
+  "rows": [
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.005114068566104931,
+      "reference_mean": 0.4207374761328899,
+      "relative_difference": 0.012155010799393713,
+      "interval_95": [
+        0.004152530824115044,
+        0.006205598963447488
+      ],
+      "bonferroni_9_interval_95": [
+        0.0038256400985081426,
+        0.006673880224007491
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": -0.0023247415634524114,
+      "reference_mean": 0.4432607444285269,
+      "relative_difference": -0.005244636689968068,
+      "interval_95": [
+        -0.0033450969133807136,
+        -0.0013546877342404664
+      ],
+      "bonferroni_9_interval_95": [
+        -0.0038260744174951097,
+        -0.0009703749946917069
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_continuous",
+      "mean": 0.4207374761328899,
+      "interval_95": [
+        0.39158726574011365,
+        0.45161493316819
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_physics",
+      "mean": 0.4258515446989948,
+      "interval_95": [
+        0.39604820053058404,
+        0.45741677791753194
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_unchanged",
+      "mean": 0.4432607444285269,
+      "interval_95": [
+        0.4115812874233662,
+        0.4771542358333622
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_lr_only",
+      "mean": 0.44091082623969513,
+      "interval_95": [
+        0.4095122129159631,
+        0.4745918659366063
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_decay_only",
+      "mean": 0.4433190318950281,
+      "interval_95": [
+        0.411623830599079,
+        0.4772076562821035
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_both",
+      "mean": 0.441019466956955,
+      "interval_95": [
+        0.4096445730770599,
+        0.47469530937629784
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": -0.41498213737365086,
+      "reference_mean": 12.751935321315731,
+      "relative_difference": -0.032542678967323484,
+      "interval_95": [
+        -0.4597475716746262,
+        -0.370030414859167
+      ],
+      "bonferroni_9_interval_95": [
+        -0.47817068145866437,
+        -0.3519097503933646
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.02495739073710368,
+      "reference_mean": 11.432764992290249,
+      "relative_difference": 0.0021829706771663584,
+      "interval_95": [
+        -0.027472009965265245,
+        0.07677727643227955
+      ],
+      "bonferroni_9_interval_95": [
+        -0.048112892994212626,
+        0.10120033246210025
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_continuous",
+      "mean": 12.751935321315731,
+      "interval_95": [
+        11.702008676954664,
+        13.852778387317597
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_physics",
+      "mean": 12.336953183942079,
+      "interval_95": [
+        11.29607799758763,
+        13.42893731215813
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_unchanged",
+      "mean": 11.432764992290249,
+      "interval_95": [
+        10.389149751267787,
+        12.528483711781481
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_lr_only",
+      "mean": 11.46246779934727,
+      "interval_95": [
+        10.421533844928678,
+        12.558967285717438
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_decay_only",
+      "mean": 11.439451825616228,
+      "interval_95": [
+        10.395790780498064,
+        12.53480561151312
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_both",
+      "mean": 11.459663800033415,
+      "interval_95": [
+        10.418619398944298,
+        12.556189125568643
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.010416666666666666,
+      "reference_mean": 0.3177083333333333,
+      "relative_difference": null,
+      "interval_95": [
+        0.0,
+        0.026041666666666664
+      ],
+      "bonferroni_9_interval_95": [
+        0.0,
+        0.03645833333333333
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.0026041666666666674,
+      "reference_mean": 0.3125,
+      "relative_difference": null,
+      "interval_95": [
+        -0.0078125,
+        0.015625
+      ],
+      "bonferroni_9_interval_95": [
+        -0.010416666666666666,
+        0.0234375
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_continuous",
+      "mean": 0.3177083333333333,
+      "interval_95": [
+        0.21354166666666663,
+        0.43229166666666663
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_physics",
+      "mean": 0.328125,
+      "interval_95": [
+        0.21875,
+        0.4427083333333333
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_unchanged",
+      "mean": 0.3125,
+      "interval_95": [
+        0.203125,
+        0.4270833333333333
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_lr_only",
+      "mean": 0.3125,
+      "interval_95": [
+        0.203125,
+        0.42708333333333337
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_decay_only",
+      "mean": 0.30729166666666663,
+      "interval_95": [
+        0.20312499999999997,
+        0.421875
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_both",
+      "mean": 0.3125,
+      "interval_95": [
+        0.203125,
+        0.42708333333333337
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.005003503509407597,
+      "reference_mean": 0.44208936502734136,
+      "relative_difference": 0.011317855404864017,
+      "interval_95": [
+        0.003985127878549564,
+        0.00611604867999403
+      ],
+      "bonferroni_9_interval_95": [
+        0.0035907704434659914,
+        0.006625959905298042
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": -0.0025547175441718393,
+      "reference_mean": 0.46502149806366044,
+      "relative_difference": -0.0054937622342399834,
+      "interval_95": [
+        -0.0037460499119053004,
+        -0.001442166881616786
+      ],
+      "bonferroni_9_interval_95": [
+        -0.004337255035519726,
+        -0.0010062845070392414
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_continuous",
+      "mean": 0.44208936502734136,
+      "interval_95": [
+        0.4109049926575056,
+        0.47524341373437834
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_physics",
+      "mean": 0.44709286853674896,
+      "interval_95": [
+        0.41529773299428696,
+        0.4809428475006104
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_unchanged",
+      "mean": 0.46502149806366044,
+      "interval_95": [
+        0.43106114877793594,
+        0.5015402494568171
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_lr_only",
+      "mean": 0.46244669855119525,
+      "interval_95": [
+        0.4288390867295447,
+        0.4983622809480058
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_decay_only",
+      "mean": 0.46510531772491565,
+      "interval_95": [
+        0.43116483059602106,
+        0.501612074368226
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_both",
+      "mean": 0.46257068214903707,
+      "interval_95": [
+        0.4289556469479813,
+        0.4984979402904717
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": -0.44856665312924066,
+      "reference_mean": 13.110619313234654,
+      "relative_difference": -0.03421399419907115,
+      "interval_95": [
+        -0.49129527474647966,
+        -0.4055619712622019
+      ],
+      "bonferroni_9_interval_95": [
+        -0.5097785010540031,
+        -0.3889817363088029
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.0730387666636618,
+      "reference_mean": 11.630954215531627,
+      "relative_difference": 0.0062796882620454325,
+      "interval_95": [
+        0.020910450439560416,
+        0.12471553836016563
+      ],
+      "bonferroni_9_interval_95": [
+        9.56575157597519e-05,
+        0.14892976862807367
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_continuous",
+      "mean": 13.110619313234654,
+      "interval_95": [
+        12.013160413364513,
+        14.258946408009448
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_physics",
+      "mean": 12.662052660105415,
+      "interval_95": [
+        11.577249888954446,
+        13.796703951821218
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_unchanged",
+      "mean": 11.630954215531627,
+      "interval_95": [
+        10.548171758366609,
+        12.770616876083675
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_lr_only",
+      "mean": 11.708733384382711,
+      "interval_95": [
+        10.625163667849824,
+        12.8498968220117
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_decay_only",
+      "mean": 11.636847700837652,
+      "interval_95": [
+        10.553715500521989,
+        12.776389132110348
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_both",
+      "mean": 11.705146065313894,
+      "interval_95": [
+        10.621843187272948,
+        12.847307611575449
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.010416666666666666,
+      "reference_mean": 0.34375,
+      "relative_difference": null,
+      "interval_95": [
+        0.0,
+        0.026041666666666664
+      ],
+      "bonferroni_9_interval_95": [
+        0.0,
+        0.03645833333333333
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": -0.020833333333333336,
+      "reference_mean": 0.3958333333333333,
+      "relative_difference": null,
+      "interval_95": [
+        -0.05729166666666667,
+        0.0
+      ],
+      "bonferroni_9_interval_95": [
+        -0.078125,
+        0.0
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_continuous",
+      "mean": 0.34375,
+      "interval_95": [
+        0.234375,
+        0.46875
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_physics",
+      "mean": 0.35416666666666663,
+      "interval_95": [
+        0.23958333333333334,
+        0.4739583333333333
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_unchanged",
+      "mean": 0.3958333333333333,
+      "interval_95": [
+        0.28125,
+        0.515625
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_lr_only",
+      "mean": 0.375,
+      "interval_95": [
+        0.2604166666666667,
+        0.49479166666666663
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_decay_only",
+      "mean": 0.3958333333333333,
+      "interval_95": [
+        0.28125,
+        0.515625
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_both",
+      "mean": 0.375,
+      "interval_95": [
+        0.2604166666666667,
+        0.49479166666666663
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.004241343821333472,
+      "reference_mean": 0.4597790201784001,
+      "relative_difference": 0.009224744138364068,
+      "interval_95": [
+        0.00320004784597565,
+        0.005326820324082978
+      ],
+      "bonferroni_9_interval_95": [
+        0.00279696173951309,
+        0.005776820883204514
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": -0.0038152645088772646,
+      "reference_mean": 0.484365369328106,
+      "relative_difference": -0.007876831727606086,
+      "interval_95": [
+        -0.005263338663519465,
+        -0.002495308772460101
+      ],
+      "bonferroni_9_interval_95": [
+        -0.0059812919806626,
+        -0.002006709443714308
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_continuous",
+      "mean": 0.4597790201784001,
+      "interval_95": [
+        0.42688984438876804,
+        0.4949411080005265
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_physics",
+      "mean": 0.4640203639997336,
+      "interval_95": [
+        0.4305679277770908,
+        0.4997438631435357
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_unchanged",
+      "mean": 0.484365369328106,
+      "interval_95": [
+        0.44833283441688343,
+        0.5230557579203077
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_lr_only",
+      "mean": 0.48053540804563427,
+      "interval_95": [
+        0.44514151740778,
+        0.5185432599472398
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_decay_only",
+      "mean": 0.4844533195287933,
+      "interval_95": [
+        0.44841998934242444,
+        0.5231633349525117
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_both",
+      "mean": 0.4806527517935105,
+      "interval_95": [
+        0.4452640845248914,
+        0.5186638218418241
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": -0.4254021064780165,
+      "reference_mean": 13.72824432079232,
+      "relative_difference": -0.030987364191480574,
+      "interval_95": [
+        -0.46749020722799356,
+        -0.38321567396447415
+      ],
+      "bonferroni_9_interval_95": [
+        -0.48638832657477915,
+        -0.36707493175251765
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.18334595280591773,
+      "reference_mean": 11.961443644752304,
+      "relative_difference": 0.015328078972002248,
+      "interval_95": [
+        0.13192508871080197,
+        0.23499236904922485
+      ],
+      "bonferroni_9_interval_95": [
+        0.11001584049232264,
+        0.25900258438014034
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_continuous",
+      "mean": 13.72824432079232,
+      "interval_95": [
+        12.58111449965447,
+        14.929460475925532
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_physics",
+      "mean": 13.302842214314303,
+      "interval_95": [
+        12.172436152412615,
+        14.485416802214425
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_unchanged",
+      "mean": 11.961443644752304,
+      "interval_95": [
+        10.83952133215612,
+        13.144204763278788
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_lr_only",
+      "mean": 12.148941059398737,
+      "interval_95": [
+        11.023427571900681,
+        13.337447489870629
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_decay_only",
+      "mean": 11.965701312452353,
+      "interval_95": [
+        10.841815324990746,
+        13.148799467498604
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_both",
+      "mean": 12.144895803417755,
+      "interval_95": [
+        11.01927294023437,
+        13.333889287716218
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.0,
+      "reference_mean": 0.36458333333333337,
+      "relative_difference": null,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "bonferroni_9_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": -0.015625,
+      "reference_mean": 0.43229166666666663,
+      "relative_difference": null,
+      "interval_95": [
+        -0.04166666666666667,
+        0.0
+      ],
+      "bonferroni_9_interval_95": [
+        -0.05729166666666667,
+        0.0
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_continuous",
+      "mean": 0.36458333333333337,
+      "interval_95": [
+        0.25,
+        0.484375
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_physics",
+      "mean": 0.36458333333333337,
+      "interval_95": [
+        0.25,
+        0.484375
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_unchanged",
+      "mean": 0.43229166666666663,
+      "interval_95": [
+        0.3125,
+        0.5520833333333333
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_lr_only",
+      "mean": 0.41666666666666663,
+      "interval_95": [
+        0.3020833333333333,
+        0.5364583333333333
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_decay_only",
+      "mean": 0.43229166666666663,
+      "interval_95": [
+        0.3125,
+        0.5520833333333333
+      ]
+    },
+    {
+      "domain": "joint_qr_jump",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_both",
+      "mean": 0.41666666666666663,
+      "interval_95": [
+        0.3020833333333333,
+        0.5364583333333333
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": -9.90584103418013e-05,
+      "reference_mean": 0.33885542194465906,
+      "relative_difference": -0.0002923323751861915,
+      "interval_95": [
+        -0.0007506920444643757,
+        0.0005768507496636126
+      ],
+      "bonferroni_9_interval_95": [
+        -0.0010207842844825298,
+        0.0008554655215784356
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": -0.006195048795927166,
+      "reference_mean": 0.35803434710182885,
+      "relative_difference": -0.01730294550250294,
+      "interval_95": [
+        -0.0072080830417159516,
+        -0.005225213736622528
+      ],
+      "bonferroni_9_interval_95": [
+        -0.007650351455733205,
+        -0.004846858597547335
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_continuous",
+      "mean": 0.33885542194465906,
+      "interval_95": [
+        0.3258659864941626,
+        0.3523270340378464
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_physics",
+      "mean": 0.33875636353431726,
+      "interval_95": [
+        0.32551141505241027,
+        0.3524751745675263
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_unchanged",
+      "mean": 0.35803434710182885,
+      "interval_95": [
+        0.3418427630190806,
+        0.3750192472198437
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_lr_only",
+      "mean": 0.351836768440655,
+      "interval_95": [
+        0.3362095460641302,
+        0.3682192255634365
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_decay_only",
+      "mean": 0.35797106505521614,
+      "interval_95": [
+        0.34172625772894033,
+        0.3749915144133562
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_both",
+      "mean": 0.3517785461245357,
+      "interval_95": [
+        0.33614107267845356,
+        0.3681859100359902
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.17817036475301756,
+      "reference_mean": 10.6709614870887,
+      "relative_difference": 0.016696748926382527,
+      "interval_95": [
+        0.15205567906025086,
+        0.20444785207521782
+      ],
+      "bonferroni_9_interval_95": [
+        0.1410333370066276,
+        0.21481455383350045
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.23483334703316971,
+      "reference_mean": 11.036819804571422,
+      "relative_difference": 0.021277265660883796,
+      "interval_95": [
+        0.20557341244556082,
+        0.26513709554770704
+      ],
+      "bonferroni_9_interval_95": [
+        0.19358184379212476,
+        0.2776527845560433
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_continuous",
+      "mean": 10.6709614870887,
+      "interval_95": [
+        10.242102958794655,
+        11.111532169240233
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_physics",
+      "mean": 10.849131851841719,
+      "interval_95": [
+        10.416584736557633,
+        11.294151633062219
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_unchanged",
+      "mean": 11.036819804571422,
+      "interval_95": [
+        10.620764165648813,
+        11.466336660357495
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_lr_only",
+      "mean": 11.26996253083123,
+      "interval_95": [
+        10.849130288561968,
+        11.708412354015897
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_decay_only",
+      "mean": 11.03041359969486,
+      "interval_95": [
+        10.614522334348493,
+        11.459223414407584
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_both",
+      "mean": 11.26693756750139,
+      "interval_95": [
+        10.846766014195683,
+        11.70468272358225
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.0,
+      "reference_mean": 0.0,
+      "relative_difference": null,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "bonferroni_9_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": -0.010416666666666668,
+      "reference_mean": 0.03125,
+      "relative_difference": null,
+      "interval_95": [
+        -0.02604166666666667,
+        0.0
+      ],
+      "bonferroni_9_interval_95": [
+        -0.036458333333333336,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_continuous",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_physics",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_unchanged",
+      "mean": 0.03125,
+      "interval_95": [
+        0.0,
+        0.078125
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_lr_only",
+      "mean": 0.020833333333333332,
+      "interval_95": [
+        0.0,
+        0.05208333333333333
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_decay_only",
+      "mean": 0.03125,
+      "interval_95": [
+        0.0,
+        0.078125
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_both",
+      "mean": 0.020833333333333332,
+      "interval_95": [
+        0.0,
+        0.05208333333333333
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": -0.0024508398867386073,
+      "reference_mean": 0.3484809974884264,
+      "relative_difference": -0.007032922610995463,
+      "interval_95": [
+        -0.0034513369165255774,
+        -0.001444064982373533
+      ],
+      "bonferroni_9_interval_95": [
+        -0.0038493066092473603,
+        -0.0010106710836730833
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": -0.005214481456576273,
+      "reference_mean": 0.3614997212970421,
+      "relative_difference": -0.014424579465419743,
+      "interval_95": [
+        -0.005937446090459898,
+        -0.004481455439192178
+      ],
+      "bonferroni_9_interval_95": [
+        -0.0062102021411470365,
+        -0.00415360971338474
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_continuous",
+      "mean": 0.3484809974884264,
+      "interval_95": [
+        0.3346415067667692,
+        0.36286588481879184
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_physics",
+      "mean": 0.34603015760168787,
+      "interval_95": [
+        0.33202211117088526,
+        0.36059179661315155
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_unchanged",
+      "mean": 0.3614997212970421,
+      "interval_95": [
+        0.3449807145504387,
+        0.37881567377463743
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_lr_only",
+      "mean": 0.3562684032832476,
+      "interval_95": [
+        0.3401499182472225,
+        0.37312467312073666
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_decay_only",
+      "mean": 0.3613756326019305,
+      "interval_95": [
+        0.3448369607314574,
+        0.378707572405897
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_both",
+      "mean": 0.3561779877025725,
+      "interval_95": [
+        0.3400342093098267,
+        0.3730453481910717
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.30843403200614317,
+      "reference_mean": 10.350855350065089,
+      "relative_difference": 0.029797926990082383,
+      "interval_95": [
+        0.29456631219379176,
+        0.32241866957250964
+      ],
+      "bonferroni_9_interval_95": [
+        0.28960126086467824,
+        0.3291072272380018
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.2582875627111808,
+      "reference_mean": 10.89077091595082,
+      "relative_difference": 0.023716187284124043,
+      "interval_95": [
+        0.22714621352939288,
+        0.2901737839599353
+      ],
+      "bonferroni_9_interval_95": [
+        0.21456316178396703,
+        0.3035338758760008
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_continuous",
+      "mean": 10.350855350065089,
+      "interval_95": [
+        9.92025889154025,
+        10.795691350452392
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_physics",
+      "mean": 10.659289382071233,
+      "interval_95": [
+        10.230226547395155,
+        11.102848287846758
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_unchanged",
+      "mean": 10.89077091595082,
+      "interval_95": [
+        10.479710169914256,
+        11.316739018678243
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_lr_only",
+      "mean": 11.147475149577424,
+      "interval_95": [
+        10.727019153005157,
+        11.583210098724141
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_decay_only",
+      "mean": 10.888102592076317,
+      "interval_95": [
+        10.477264031320939,
+        11.313401716475111
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_both",
+      "mean": 11.147973483872075,
+      "interval_95": [
+        10.727877513969558,
+        11.583416304181972
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.0,
+      "reference_mean": 0.0,
+      "relative_difference": null,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "bonferroni_9_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.0,
+      "reference_mean": 0.03125,
+      "relative_difference": null,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "bonferroni_9_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_continuous",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_physics",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_unchanged",
+      "mean": 0.03125,
+      "interval_95": [
+        0.0,
+        0.078125
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_lr_only",
+      "mean": 0.03125,
+      "interval_95": [
+        0.0,
+        0.078125
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_decay_only",
+      "mean": 0.03125,
+      "interval_95": [
+        0.0,
+        0.078125
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_both",
+      "mean": 0.03125,
+      "interval_95": [
+        0.0,
+        0.078125
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": -0.005499307981837084,
+      "reference_mean": 0.3556691557257023,
+      "relative_difference": -0.015461863626089178,
+      "interval_95": [
+        -0.007680531842466202,
+        -0.003329258936719104
+      ],
+      "bonferroni_9_interval_95": [
+        -0.008556340642071803,
+        -0.002496384134774094
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": -0.005292644193205295,
+      "reference_mean": 0.3656042753937936,
+      "relative_difference": -0.014476428612615565,
+      "interval_95": [
+        -0.006340803190156591,
+        -0.0042016230097854275
+      ],
+      "bonferroni_9_interval_95": [
+        -0.006799816333474092,
+        -0.00376619796206434
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_continuous",
+      "mean": 0.3556691557257023,
+      "interval_95": [
+        0.34115126274202556,
+        0.3707867523306455
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_physics",
+      "mean": 0.3501698477438652,
+      "interval_95": [
+        0.33571115337289054,
+        0.3652283640141538
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_unchanged",
+      "mean": 0.3656042753937936,
+      "interval_95": [
+        0.3487421358421657,
+        0.38342042273415133
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_lr_only",
+      "mean": 0.36031443082261383,
+      "interval_95": [
+        0.3437710167387645,
+        0.37774261893858496
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_decay_only",
+      "mean": 0.3655113292318258,
+      "interval_95": [
+        0.3486176482091136,
+        0.3833534701277913
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_both",
+      "mean": 0.360215885416595,
+      "interval_95": [
+        0.3436658780615058,
+        0.37766447827924815
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.3804269668727729,
+      "reference_mean": 9.63243027196172,
+      "relative_difference": 0.03949439094099935,
+      "interval_95": [
+        0.3568968028491209,
+        0.40332422983906685
+      ],
+      "bonferroni_9_interval_95": [
+        0.3467041940012016,
+        0.412009094261574
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.1939393669438999,
+      "reference_mean": 10.542303594706716,
+      "relative_difference": 0.01839629879766285,
+      "interval_95": [
+        0.16071808244261243,
+        0.22829342238142245
+      ],
+      "bonferroni_9_interval_95": [
+        0.14666471725856567,
+        0.2437714366304996
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_continuous",
+      "mean": 9.63243027196172,
+      "interval_95": [
+        9.202512308564673,
+        10.078476082163496
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_physics",
+      "mean": 10.012857238834492,
+      "interval_95": [
+        9.588793052799458,
+        10.450910364239009
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_unchanged",
+      "mean": 10.542303594706716,
+      "interval_95": [
+        10.12956259919766,
+        10.966023252636274
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_lr_only",
+      "mean": 10.733625101873713,
+      "interval_95": [
+        10.310704196038778,
+        11.17210188025507
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_decay_only",
+      "mean": 10.537240427073296,
+      "interval_95": [
+        10.124963932815106,
+        10.960777561095016
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_both",
+      "mean": 10.733797653794095,
+      "interval_95": [
+        10.311123358326435,
+        11.171330226286257
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": -0.010416666666666666,
+      "reference_mean": 0.015625,
+      "relative_difference": null,
+      "interval_95": [
+        -0.03125,
+        0.0
+      ],
+      "bonferroni_9_interval_95": [
+        -0.05208333333333333,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.005208333333333333,
+      "reference_mean": 0.036458333333333336,
+      "relative_difference": null,
+      "interval_95": [
+        0.0,
+        0.015625
+      ],
+      "bonferroni_9_interval_95": [
+        0.0,
+        0.026041666666666664
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_continuous",
+      "mean": 0.015625,
+      "interval_95": [
+        0.0,
+        0.041666666666666664
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_physics",
+      "mean": 0.005208333333333333,
+      "interval_95": [
+        0.0,
+        0.015625
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_unchanged",
+      "mean": 0.036458333333333336,
+      "interval_95": [
+        0.0,
+        0.08333333333333334
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_lr_only",
+      "mean": 0.04166666666666667,
+      "interval_95": [
+        0.005208333333333333,
+        0.09375
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_decay_only",
+      "mean": 0.036458333333333336,
+      "interval_95": [
+        0.0,
+        0.08333333333333334
+      ]
+    },
+    {
+      "domain": "dynamics_switch",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_both",
+      "mean": 0.04166666666666667,
+      "interval_95": [
+        0.005208333333333333,
+        0.09375
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.00335975383448402,
+      "reference_mean": 0.12613855057759144,
+      "relative_difference": 0.026635424452711935,
+      "interval_95": [
+        0.0026474501425553794,
+        0.004078411195648858
+      ],
+      "bonferroni_9_interval_95": [
+        0.002362208252693699,
+        0.004383012935403085
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": -0.001261710602766568,
+      "reference_mean": 0.14777818834323853,
+      "relative_difference": -0.00853786757647917,
+      "interval_95": [
+        -0.0018756881839216786,
+        -0.0006610614135511974
+      ],
+      "bonferroni_9_interval_95": [
+        -0.0021304437623957274,
+        -0.0004153566917078982
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_continuous",
+      "mean": 0.12613855057759144,
+      "interval_95": [
+        0.11743168755309942,
+        0.13487497538833423
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_physics",
+      "mean": 0.1294983044120755,
+      "interval_95": [
+        0.12056793720483774,
+        0.1385539747608852
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_unchanged",
+      "mean": 0.14777818834323853,
+      "interval_95": [
+        0.13755169969124928,
+        0.15793769475013603
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_lr_only",
+      "mean": 0.14651943393586567,
+      "interval_95": [
+        0.13647010878730265,
+        0.15652195812325276
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_decay_only",
+      "mean": 0.14771359443293122,
+      "interval_95": [
+        0.13746137526423544,
+        0.1578858180116836
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_both",
+      "mean": 0.14644892763477096,
+      "interval_95": [
+        0.1363967143493926,
+        0.15645211303797082
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": -0.0016633884016581842,
+      "reference_mean": 1.7998053932703377,
+      "relative_difference": -0.000924204587828089,
+      "interval_95": [
+        -0.00891932397320592,
+        0.005459836131135674
+      ],
+      "bonferroni_9_interval_95": [
+        -0.011881565386549811,
+        0.008243191536528484
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.017916108826625442,
+      "reference_mean": 1.833602732265919,
+      "relative_difference": 0.009770987199874629,
+      "interval_95": [
+        0.00989614454874479,
+        0.025920802316508874
+      ],
+      "bonferroni_9_interval_95": [
+        0.006526264137352507,
+        0.029199808242804354
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_continuous",
+      "mean": 1.7998053932703377,
+      "interval_95": [
+        1.6717047228220718,
+        1.9298357533127213
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_physics",
+      "mean": 1.7981420048686794,
+      "interval_95": [
+        1.669856554426413,
+        1.9286870375217307
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_unchanged",
+      "mean": 1.833602732265919,
+      "interval_95": [
+        1.7083110901890366,
+        1.9599481766225533
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_lr_only",
+      "mean": 1.8520384444724742,
+      "interval_95": [
+        1.7288943802347152,
+        1.9771070853325836
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_decay_only",
+      "mean": 1.8355804090540997,
+      "interval_95": [
+        1.710205309707845,
+        1.9619945885296082
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "control_integral",
+      "comparison": "absolute_both",
+      "mean": 1.852976914500795,
+      "interval_95": [
+        1.7298461085121841,
+        1.9780191785011565
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.0,
+      "reference_mean": 0.0,
+      "relative_difference": null,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "bonferroni_9_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.0,
+      "reference_mean": 0.0,
+      "relative_difference": null,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "bonferroni_9_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_continuous",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_physics",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_unchanged",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_lr_only",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_decay_only",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 0,
+      "metric": "tracking_loss",
+      "comparison": "absolute_both",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.00262102255703391,
+      "reference_mean": 0.13313834683231252,
+      "relative_difference": 0.019686458630398068,
+      "interval_95": [
+        0.0018412499408862113,
+        0.0034121910734478973
+      ],
+      "bonferroni_9_interval_95": [
+        0.0015091205318185155,
+        0.003732702863811604
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": -0.0005559773654106622,
+      "reference_mean": 0.15271903550821855,
+      "relative_difference": -0.0036405243364750184,
+      "interval_95": [
+        -0.0014553893346442852,
+        0.00032649938026371326
+      ],
+      "bonferroni_9_interval_95": [
+        -0.0018014079183389152,
+        0.0006804536455817166
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_continuous",
+      "mean": 0.13313834683231252,
+      "interval_95": [
+        0.12397932756046638,
+        0.14234892034201216
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_physics",
+      "mean": 0.1357593693893464,
+      "interval_95": [
+        0.12630968243269813,
+        0.14532047631320846
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_unchanged",
+      "mean": 0.15271903550821855,
+      "interval_95": [
+        0.1419871373286083,
+        0.163252586648225
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_lr_only",
+      "mean": 0.15216889067313677,
+      "interval_95": [
+        0.1417493445704687,
+        0.16247814443100303
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_decay_only",
+      "mean": 0.15268210967871826,
+      "interval_95": [
+        0.1419333264662928,
+        0.1632301690463377
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_both",
+      "mean": 0.15212029978297872,
+      "interval_95": [
+        0.1417065286759505,
+        0.16243964071570816
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": -0.0011332144180257256,
+      "reference_mean": 1.866866139144388,
+      "relative_difference": -0.0006070142868117445,
+      "interval_95": [
+        -0.007578483395912774,
+        0.005243736490143123
+      ],
+      "bonferroni_9_interval_95": [
+        -0.010289836175020595,
+        0.007726542349890235
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.01880047447688761,
+      "reference_mean": 1.8977155876825258,
+      "relative_difference": 0.009906897850718816,
+      "interval_95": [
+        0.010408724388000971,
+        0.027267684112439017
+      ],
+      "bonferroni_9_interval_95": [
+        0.007054548917596798,
+        0.03055401938930557
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_continuous",
+      "mean": 1.866866139144388,
+      "interval_95": [
+        1.733704578491327,
+        2.00252856192616
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_physics",
+      "mean": 1.865732924726362,
+      "interval_95": [
+        1.733159496214018,
+        2.000426916007328
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_unchanged",
+      "mean": 1.8977155876825258,
+      "interval_95": [
+        1.769564503422908,
+        2.0280555269607197
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_lr_only",
+      "mean": 1.9171127568523483,
+      "interval_95": [
+        1.7906246492900235,
+        2.045712531088722
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_decay_only",
+      "mean": 1.8999294195065881,
+      "interval_95": [
+        1.7715735613753334,
+        2.0303561735456377
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "control_integral",
+      "comparison": "absolute_both",
+      "mean": 1.9181331992905406,
+      "interval_95": [
+        1.7917065252982516,
+        2.046773838744365
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.0,
+      "reference_mean": 0.0,
+      "relative_difference": null,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "bonferroni_9_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.0,
+      "reference_mean": 0.0,
+      "relative_difference": null,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "bonferroni_9_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_continuous",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_physics",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_unchanged",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_lr_only",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_decay_only",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 40,
+      "metric": "tracking_loss",
+      "comparison": "absolute_both",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.0007018629303842409,
+      "reference_mean": 0.132856103503889,
+      "relative_difference": 0.0052828805894017195,
+      "interval_95": [
+        -0.0003493470724018944,
+        0.0017680436203219743
+      ],
+      "bonferroni_9_interval_95": [
+        -0.0007973066125795099,
+        0.00223672405787055
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": -0.0018425940900279473,
+      "reference_mean": 0.1555168264831718,
+      "relative_difference": -0.01184819759826652,
+      "interval_95": [
+        -0.0030726613682033875,
+        -0.0006497470022423559
+      ],
+      "bonferroni_9_interval_95": [
+        -0.003568743257805011,
+        -0.00013398028046480978
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_continuous",
+      "mean": 0.132856103503889,
+      "interval_95": [
+        0.12351750904510005,
+        0.1421742298009695
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_physics",
+      "mean": 0.1335579664342732,
+      "interval_95": [
+        0.12401601862232432,
+        0.14312466283338612
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_unchanged",
+      "mean": 0.1555168264831718,
+      "interval_95": [
+        0.1445491195909426,
+        0.1662965982337277
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_lr_only",
+      "mean": 0.1536849846674588,
+      "interval_95": [
+        0.143102312788085,
+        0.1641641310445353
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_decay_only",
+      "mean": 0.15549618561350076,
+      "interval_95": [
+        0.14451409544309077,
+        0.1662813552547024
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_rmse",
+      "comparison": "absolute_both",
+      "mean": 0.1536428392491579,
+      "interval_95": [
+        0.14305787142228496,
+        0.1641247165910091
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.005267113021933192,
+      "reference_mean": 1.9188215981229069,
+      "relative_difference": 0.0027449727619731617,
+      "interval_95": [
+        -0.0016985915355600192,
+        0.012401967816887568
+      ],
+      "bonferroni_9_interval_95": [
+        -0.004546666078989581,
+        0.015318622594499915
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.019276386600943496,
+      "reference_mean": 1.9671666366291563,
+      "relative_difference": 0.009799061371828977,
+      "interval_95": [
+        0.010397666124253876,
+        0.028138898852137495
+      ],
+      "bonferroni_9_interval_95": [
+        0.0069806459872265424,
+        0.03181552395393151
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_continuous",
+      "mean": 1.9188215981229069,
+      "interval_95": [
+        1.7820045634050512,
+        2.059043461860316
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_physics",
+      "mean": 1.9240887111448401,
+      "interval_95": [
+        1.7890734412934735,
+        2.0615857309314505
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_unchanged",
+      "mean": 1.9671666366291563,
+      "interval_95": [
+        1.835435266133634,
+        2.101293166313918
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_lr_only",
+      "mean": 1.987083287755362,
+      "interval_95": [
+        1.8568840429782614,
+        2.118999578098839
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_decay_only",
+      "mean": 1.9696599820081424,
+      "interval_95": [
+        1.8379594765259997,
+        2.103894042205812
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "control_integral",
+      "comparison": "absolute_both",
+      "mean": 1.9882961040838236,
+      "interval_95": [
+        1.8581370951979161,
+        2.12031584692913
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "physics_minus_calibrated_continuous",
+      "mean_difference": 0.0,
+      "reference_mean": 0.0,
+      "relative_difference": null,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "bonferroni_9_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "learning_rate_main_effect",
+      "mean_difference": 0.0,
+      "reference_mean": 0.0,
+      "relative_difference": null,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "bonferroni_9_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_continuous",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_physics",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_unchanged",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_lr_only",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_decay_only",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "r_heavy_tail",
+      "delay_ms": 80,
+      "metric": "tracking_loss",
+      "comparison": "absolute_both",
+      "mean": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

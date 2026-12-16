@@ -1,0 +1,2132 @@
+{
+  "scope": "New independent model initializations and new paired evaluation and calibration scenes, reuse of historical training and validation scenarios. 48 scenes crossed with three model seeds and four arms. Scene and seed cluster bootstrap is descriptive, with three seeds only, and is not multiplicity adjusted.",
+  "draws": 10000,
+  "rows": [
+    {
+      "domain": "joint",
+      "delay_ticks": 0,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "difference": 5.479705257875315e-05,
+      "base": 0.0027758056945063306,
+      "relative_difference": 0.019740954018216558,
+      "scene_seed_bootstrap_95": [
+        -4.683896255028102e-05,
+        0.00018494377202289783
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -3.6333937199098946e-05,
+          "base": 0.0027938725865811567,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 6.388490565763294e-06,
+          "base": 0.0027234690555088827,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0001943366043695951,
+          "base": 0.0028100754414289533,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.0027758056945063306,
+        0.002801311058737753,
+        0.002765626961264136,
+        0.0028497157021902205
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 0,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "difference": 1.9112955105136726e-05,
+      "base": 0.0027758056945063306,
+      "relative_difference": 0.006885552235505415,
+      "scene_seed_bootstrap_95": [
+        -6.438038017441193e-05,
+        9.214424602405674e-05
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 8.388481758405296e-05,
+          "base": 0.0027938725865811567,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 4.0564787244667235e-05,
+          "base": 0.0027234690555088827,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -6.711073951331002e-05,
+          "base": 0.0028100754414289533,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.0027758056945063306,
+        0.002801311058737753,
+        0.002765626961264136,
+        0.0028497157021902205
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 0,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "physics",
+      "difference": -0.012474030215860826,
+      "base": 6.157464787756065,
+      "relative_difference": -0.002025838660200715,
+      "scene_seed_bootstrap_95": [
+        -0.07105194812651859,
+        0.033064676268868526
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -0.07055307544796621,
+          "base": 6.111269398573758,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 0.01194619475815917,
+          "base": 6.221611695241666,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 0.021184790042224556,
+          "base": 6.139513269452768,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        6.157464787756065,
+        6.1499316183345245,
+        6.166160796806782,
+        6.148745905796599
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 0,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "lr",
+      "difference": 0.003755148256396431,
+      "base": 6.157464787756065,
+      "relative_difference": 0.0006098529810293729,
+      "scene_seed_bootstrap_95": [
+        -0.021026982849332482,
+        0.02415352300300313
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.013363411020759804,
+          "base": 6.111269398573758,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -0.015897995514782586,
+          "base": 6.221611695241666,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 0.013800029263212076,
+          "base": 6.139513269452768,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        6.157464787756065,
+        6.1499316183345245,
+        6.166160796806782,
+        6.148745905796599
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 0,
+      "metric": "failure",
+      "effect": "physics",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 0,
+      "metric": "failure",
+      "effect": "lr",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 2,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "difference": 4.143752747151013e-05,
+      "base": 0.003140968973761288,
+      "relative_difference": 0.013192593692477321,
+      "scene_seed_bootstrap_95": [
+        -3.8119542039715558e-06,
+        8.627505028209195e-05
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 4.248542135801962e-05,
+          "base": 0.00312181320046945,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 4.974115079703478e-06,
+          "base": 0.003125431327705893,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 7.68530459768073e-05,
+          "base": 0.0031756623931085207,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.003140968973761288,
+        0.0031815279347422987,
+        0.003159907758780526,
+        0.003202223852742535
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 2,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "difference": 1.981735150973723e-05,
+      "base": 0.003140968973761288,
+      "relative_difference": 0.006309311449837754,
+      "scene_seed_bootstrap_95": [
+        -1.5963533905970415e-05,
+        5.712278481504159e-05
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 1.1608533334995452e-05,
+          "base": 0.00312181320046945,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 3.842272611785099e-05,
+          "base": 0.003125431327705893,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 9.420795076365247e-06,
+          "base": 0.0031756623931085207,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.003140968973761288,
+        0.0031815279347422987,
+        0.003159907758780526,
+        0.003202223852742535
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 2,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "physics",
+      "difference": 0.05147833833275623,
+      "base": 6.258239333772178,
+      "relative_difference": 0.008225690260031565,
+      "scene_seed_bootstrap_95": [
+        0.01894885933952897,
+        0.08977027575192185
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.026615532066361677,
+          "base": 6.256479395184848,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 0.09319296587171651,
+          "base": 6.256183512997029,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 0.03462651706019048,
+          "base": 6.262055093134658,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        6.258239333772178,
+        6.317578170568725,
+        6.223285737641678,
+        6.266903577510643
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 2,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "lr",
+      "difference": -0.04281409459429104,
+      "base": 6.258239333772178,
+      "relative_difference": -0.006841236378296942,
+      "scene_seed_bootstrap_95": [
+        -0.07540204265840725,
+        -0.015222007282064486
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -0.03090783055204921,
+          "base": 6.256479395184848,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -0.07407533228667056,
+          "base": 6.256183512997029,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -0.023459120944153325,
+          "base": 6.262055093134658,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        6.258239333772178,
+        6.317578170568725,
+        6.223285737641678,
+        6.266903577510643
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 2,
+      "metric": "failure",
+      "effect": "physics",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 2,
+      "metric": "failure",
+      "effect": "lr",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 4,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "difference": -7.725739692615583e-06,
+      "base": 0.0034813412887119057,
+      "relative_difference": -0.0022191848060590757,
+      "scene_seed_bootstrap_95": [
+        -5.7364253663641736e-05,
+        4.7929589491839065e-05
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -3.408051658060202e-06,
+          "base": 0.003423162294203046,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 2.298770801741061e-05,
+          "base": 0.003455766112012565,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -4.275687543719717e-05,
+          "base": 0.0035650954599201075,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.0034813412887119057,
+        0.0034653189970208754,
+        0.0034688108449170067,
+        0.003469381657222807
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 4,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "difference": -4.233891796483328e-06,
+      "base": 0.0034813412887119057,
+      "relative_difference": -0.0012161668292079073,
+      "scene_seed_bootstrap_95": [
+        -4.093039422016027e-05,
+        3.814949239372557e-05
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -2.0549820774179673e-05,
+          "base": 0.003423162294203046,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 1.599318714684408e-05,
+          "base": 0.003455766112012565,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -8.145041762114394e-06,
+          "base": 0.0035650954599201075,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.0034813412887119057,
+        0.0034653189970208754,
+        0.0034688108449170067,
+        0.003469381657222807
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 4,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "physics",
+      "difference": 0.023423964605551677,
+      "base": 6.427531051100919,
+      "relative_difference": 0.003644317611120615,
+      "scene_seed_bootstrap_95": [
+        -0.009926042696311851,
+        0.05419668352346769
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.02179909919673852,
+          "base": 6.39790253950087,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 0.047621745931825686,
+          "base": 6.420348696241629,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0008510486880908228,
+          "base": 6.464341917560262,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        6.427531051100919,
+        6.468218608223556,
+        6.3981359973010825,
+        6.40429636938955
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 4,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "lr",
+      "difference": -0.04665864631692185,
+      "base": 6.427531051100919,
+      "relative_difference": -0.007259186450593665,
+      "scene_seed_bootstrap_95": [
+        -0.06662548803018269,
+        -0.02716159547555367
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -0.03429402042912171,
+          "base": 6.39790253950087,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -0.06229627122299125,
+          "base": 6.420348696241629,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -0.043385647298652574,
+          "base": 6.464341917560262,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        6.427531051100919,
+        6.468218608223556,
+        6.3981359973010825,
+        6.40429636938955
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 4,
+      "metric": "failure",
+      "effect": "physics",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ticks": 4,
+      "metric": "failure",
+      "effect": "lr",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 0,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "difference": 0.00013413015058219408,
+      "base": 0.002662127685545789,
+      "relative_difference": 0.05038456694262384,
+      "scene_seed_bootstrap_95": [
+        1.036043669730748e-05,
+        0.0002987579389542341
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 2.1739302864104733e-05,
+          "base": 0.002624869119257035,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 7.069749656517395e-05,
+          "base": 0.0026813911175010527,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 0.00030995365231730365,
+          "base": 0.0026801228198792795,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.002662127685545789,
+        0.002762604272452122,
+        0.002646126738900297,
+        0.002813910453158352
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 0,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "difference": 1.7652617030368863e-05,
+      "base": 0.002662127685545789,
+      "relative_difference": 0.006631018161230582,
+      "scene_seed_bootstrap_95": [
+        -8.471935833728381e-05,
+        9.686056708509258e-05
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 8.564538294549711e-05,
+          "base": 0.002624869119257035,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 5.836134410615399e-05,
+          "base": 0.0026813911175010527,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -9.104887596054452e-05,
+          "base": 0.0026801228198792795,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.002662127685545789,
+        0.002762604272452122,
+        0.002646126738900297,
+        0.002813910453158352
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 0,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "physics",
+      "difference": 0.016597262047875625,
+      "base": 5.684782694080077,
+      "relative_difference": 0.002919594809694204,
+      "scene_seed_bootstrap_95": [
+        -0.04860871389801673,
+        0.06718077034654622
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -0.049044998511279525,
+          "base": 5.683559418998283,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 0.04667711557997411,
+          "base": 5.7133710138445695,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0521596690749323,
+          "base": 5.657417649397378,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        5.684782694080077,
+        5.7057601343270825,
+        5.679936242657486,
+        5.692153326506233
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 0,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "lr",
+      "difference": -0.009226629621720791,
+      "base": 5.684782694080077,
+      "relative_difference": -0.0016230399855616403,
+      "scene_seed_bootstrap_95": [
+        -0.035733759239925195,
+        0.015032956129548525
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -0.019745473064558778,
+          "base": 5.683559418998283,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -0.021711834059084726,
+          "base": 5.7133710138445695,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 0.013777418258481139,
+          "base": 5.657417649397378,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        5.684782694080077,
+        5.7057601343270825,
+        5.679936242657486,
+        5.692153326506233
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 0,
+      "metric": "failure",
+      "effect": "physics",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 0,
+      "metric": "failure",
+      "effect": "lr",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 2,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "difference": 0.00011364243848727025,
+      "base": 0.002975053896552531,
+      "relative_difference": 0.038198446965602276,
+      "scene_seed_bootstrap_95": [
+        5.339125681789911e-05,
+        0.00017957800776397187
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.00010794867649746089,
+          "base": 0.002918622019092038,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 6.195903803555707e-05,
+          "base": 0.0030181852123487563,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 0.00017101960092879282,
+          "base": 0.0029883544582167986,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.002975053896552531,
+        0.003085989763686858,
+        0.0029891861940247936,
+        0.003105535203865007
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 2,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "difference": 1.683886882520598e-05,
+      "base": 0.002975053896552531,
+      "relative_difference": 0.0056600214351473525,
+      "scene_seed_bootstrap_95": [
+        -2.5130743517330306e-05,
+        6.311153025715332e-05
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 7.92577836258641e-07,
+          "base": 0.002918622019092038,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 5.0624951931626524e-05,
+          "base": 0.0030181852123487563,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -9.009232922672252e-07,
+          "base": 0.0029883544582167986,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.002975053896552531,
+        0.003085989763686858,
+        0.0029891861940247936,
+        0.003105535203865007
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 2,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "physics",
+      "difference": 0.001116389378252454,
+      "base": 5.683680066209801,
+      "relative_difference": 0.00019642016532378916,
+      "scene_seed_bootstrap_95": [
+        -0.015128772606021785,
+        0.017087180333209103
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.00826247302424788,
+          "base": 5.687906828140563,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -0.002959340596460492,
+          "base": 5.680912043666488,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -0.0019539642930300263,
+          "base": 5.682221326822352,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        5.683680066209801,
+        5.685913542802893,
+        5.652562026092401,
+        5.652561328255814
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 2,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "lr",
+      "difference": -0.0322351273322388,
+      "base": 5.683680066209801,
+      "relative_difference": -0.00567152389943282,
+      "scene_seed_bootstrap_95": [
+        -0.06438241546433791,
+        -0.0007390679738427771
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -0.039843034683263806,
+          "base": 5.687906828140563,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -0.05545164469805556,
+          "base": 5.680912043666488,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -0.001410702615397055,
+          "base": 5.682221326822352,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        5.683680066209801,
+        5.685913542802893,
+        5.652562026092401,
+        5.652561328255814
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 2,
+      "metric": "failure",
+      "effect": "physics",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 2,
+      "metric": "failure",
+      "effect": "lr",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 4,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "difference": 4.047647524485775e-05,
+      "base": 0.0032542162113591584,
+      "relative_difference": 0.012438164097262706,
+      "scene_seed_bootstrap_95": [
+        -1.1793450110921895e-05,
+        9.794368385411425e-05
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 6.0517454092197116e-05,
+          "base": 0.003182778494757505,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 4.669656534139805e-05,
+          "base": 0.0032836375111568073,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 1.4215406300978092e-05,
+          "base": 0.003296232628163163,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.0032542162113591584,
+        0.003278174128712197,
+        0.0032208408354303434,
+        0.0032778358685670206
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 4,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "difference": -1.685681803699543e-05,
+      "base": 0.0032542162113591584,
+      "relative_difference": -0.005179993258639382,
+      "scene_seed_bootstrap_95": [
+        -6.42668404993058e-05,
+        3.8344010534742774e-05
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -5.476923682598609e-05,
+          "base": 0.003182778494757505,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 2.0207769511885254e-05,
+          "base": 0.0032836375111568073,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -1.6008986796885446e-05,
+          "base": 0.003296232628163163,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.0032542162113591584,
+        0.003278174128712197,
+        0.0032208408354303434,
+        0.0032778358685670206
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 4,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "physics",
+      "difference": -0.013376446511086418,
+      "base": 5.658917702486637,
+      "relative_difference": -0.002363781771416918,
+      "scene_seed_bootstrap_95": [
+        -0.04855015852042969,
+        0.020154834128016125
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.014281551911037036,
+          "base": 5.632563148885822,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -0.03581851838261129,
+          "base": 5.693197403756596,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -0.018592373061685,
+          "base": 5.650992554817493,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        5.658917702486637,
+        5.647268280782583,
+        5.6264083360912736,
+        5.611304864773156
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 4,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "lr",
+      "difference": -0.03423639120239497,
+      "base": 5.658917702486637,
+      "relative_difference": -0.006049989238640251,
+      "scene_seed_bootstrap_95": [
+        -0.057691075200904336,
+        -0.01334366852257684
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -0.03227950753639676,
+          "base": 5.632563148885822,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -0.0519942843089355,
+          "base": 5.693197403756596,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -0.018435381761852648,
+          "base": 5.650992554817493,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        5.658917702486637,
+        5.647268280782583,
+        5.6264083360912736,
+        5.611304864773156
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 4,
+      "metric": "failure",
+      "effect": "physics",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ticks": 4,
+      "metric": "failure",
+      "effect": "lr",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 0,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "difference": 3.4105107969241965e-05,
+      "base": 0.0012328901926687702,
+      "relative_difference": 0.027662729553729757,
+      "scene_seed_bootstrap_95": [
+        -3.516840630723532e-05,
+        0.00012609439192447333
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -7.570888416779444e-06,
+          "base": 0.0012665887490846209,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -1.967556177187898e-05,
+          "base": 0.0012241457052773587,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 0.00012956177409638434,
+          "base": 0.0012079361236443308,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.0012328901926687702,
+        0.0012532442985382006,
+        0.0012413367299191217,
+        0.0012891928399881754
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 0,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "difference": 2.2197539350163196e-05,
+      "base": 0.0012328901926687702,
+      "relative_difference": 0.01800447394436109,
+      "scene_seed_bootstrap_95": [
+        -3.843780603961506e-05,
+        0.0001027409040550379
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.00010530393391836142,
+          "base": 0.0012665887490846209,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -1.3164427454303337e-05,
+          "base": 0.0012241457052773587,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -2.55468884135685e-05,
+          "base": 0.0012079361236443308,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.0012328901926687702,
+        0.0012532442985382006,
+        0.0012413367299191217,
+        0.0012891928399881754
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 0,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "physics",
+      "difference": -0.02148647764753755,
+      "base": 3.7062471605971488,
+      "relative_difference": -0.005797367719015172,
+      "scene_seed_bootstrap_95": [
+        -0.05451259175873719,
+        0.010215169632618084
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -0.052064694317284,
+          "base": 3.653141732422439,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -0.021151189612179617,
+          "base": 3.765405825077501,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 0.00875645098685097,
+          "base": 3.700193924291503,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        3.7062471605971488,
+        3.687816414256243,
+        3.711133335801092,
+        3.6865911268469223
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 0,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "lr",
+      "difference": 0.0018304438973122132,
+      "base": 3.7062471605971488,
+      "relative_difference": 0.0004938806879294292,
+      "scene_seed_bootstrap_95": [
+        -0.015805308241600684,
+        0.0180888027190445
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.015619848973049704,
+          "base": 3.653141732422439,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -0.01594821997717055,
+          "base": 3.765405825077501,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0058197026960574855,
+          "base": 3.700193924291503,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        3.7062471605971488,
+        3.687816414256243,
+        3.711133335801092,
+        3.6865911268469223
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 0,
+      "metric": "failure",
+      "effect": "physics",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 0,
+      "metric": "failure",
+      "effect": "lr",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 2,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "difference": 2.0581906387764595e-05,
+      "base": 0.0011738540491609342,
+      "relative_difference": 0.017533616212745063,
+      "scene_seed_bootstrap_95": [
+        -1.579442297294994e-05,
+        6.499806294353652e-05
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -7.403313023894135e-06,
+          "base": 0.0011426951811897383,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 8.970960038214201e-06,
+          "base": 0.0012619671797869754,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 6.0178072148973725e-05,
+          "base": 0.0011168997865060894,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.0011738540491609342,
+        0.001201892659583211,
+        0.0012278490693223881,
+        0.0012409742716756407
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 2,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "difference": 4.653831612694188e-05,
+      "base": 0.0011738540491609342,
+      "relative_difference": 0.03964574314856882,
+      "scene_seed_bootstrap_95": [
+        -9.312135769855416e-06,
+        9.536643355790572e-05
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 6.487424790069897e-05,
+          "base": 0.0011426951811897383,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -1.0387019643783903e-05,
+          "base": 0.0012619671797869754,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 8.512772012391058e-05,
+          "base": 0.0011168997865060894,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.0011738540491609342,
+        0.001201892659583211,
+        0.0012278490693223881,
+        0.0012409742716756407
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 2,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "physics",
+      "difference": 0.059661637531991434,
+      "base": 3.836062560921576,
+      "relative_difference": 0.015552832255597603,
+      "scene_seed_bootstrap_95": [
+        0.025011023040788526,
+        0.09809771170768182
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.02477073738089018,
+          "base": 3.8336786704557344,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 0.10075995701363367,
+          "base": 3.8429431183415708,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 0.053454218201450444,
+          "base": 3.8315658939674244,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        3.836062560921576,
+        3.9039066257250905,
+        3.8072824138368953,
+        3.8587616240973635
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 2,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "lr",
+      "difference": -0.03696257435620445,
+      "base": 3.836062560921576,
+      "relative_difference": -0.00963555045549741,
+      "scene_seed_bootstrap_95": [
+        -0.0640449189383734,
+        -0.01565329793751184
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -0.02082965742099629,
+          "base": 3.8336786704557344,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -0.06559480512982008,
+          "base": 3.8429431183415708,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -0.024463260517796973,
+          "base": 3.8315658939674244,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        3.836062560921576,
+        3.9039066257250905,
+        3.8072824138368953,
+        3.8587616240973635
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 2,
+      "metric": "failure",
+      "effect": "physics",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 2,
+      "metric": "failure",
+      "effect": "lr",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 4,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "difference": 1.584146070991678e-05,
+      "base": 0.0012115648633242194,
+      "relative_difference": 0.0130752064453668,
+      "scene_seed_bootstrap_95": [
+        -4.318968704821755e-05,
+        7.708478040825212e-05
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -4.152637513718542e-06,
+          "base": 0.0010941033722682324,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 7.700886857147575e-05,
+          "base": 0.0012604325232194648,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -2.5331848928006863e-05,
+          "base": 0.0012801586944849617,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.0012115648633242194,
+        0.0012207821753727525,
+        0.0011976196020671266,
+        0.0012200852114384274
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 4,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "difference": -7.321112595709012e-06,
+      "base": 0.0012115648633242194,
+      "relative_difference": -0.006042691412840894,
+      "scene_seed_bootstrap_95": [
+        -8.442192331347836e-05,
+        8.479534164686826e-05
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -3.6140963381467485e-05,
+          "base": 0.0010941033722682324,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -7.664115879435147e-05,
+          "base": 0.0012604325232194648,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 9.081878438869191e-05,
+          "base": 0.0012801586944849617,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        0.0012115648633242194,
+        0.0012207821753727525,
+        0.0011976196020671266,
+        0.0012200852114384274
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 4,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "physics",
+      "difference": 0.04079856144572146,
+      "base": 4.059013578506582,
+      "relative_difference": 0.01005134884538433,
+      "scene_seed_bootstrap_95": [
+        0.014098359573327814,
+        0.0717961149705057
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.021876217923495322,
+          "base": 4.048095504951042,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": 0.07148358188160049,
+          "base": 4.042381812351341,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": 0.029035884532068557,
+          "base": 4.086563418217364,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        4.059013578506582,
+        4.118175656691104,
+        4.033651518940713,
+        4.056086563647635
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 4,
+      "metric": "sampled_applied_torque_integral_nm2s",
+      "effect": "lr",
+      "difference": -0.04372557630466881,
+      "base": 4.059013578506582,
+      "relative_difference": -0.010772463668563681,
+      "scene_seed_bootstrap_95": [
+        -0.05825454023060901,
+        -0.029451080998115026
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": -0.034260253405444106,
+          "base": 4.048095504951042,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120302,
+          "difference": -0.05715935961338955,
+          "base": 4.042381812351341,
+          "baseline_failure": null
+        },
+        {
+          "seed": 120303,
+          "difference": -0.039757115895172786,
+          "base": 4.086563418217364,
+          "baseline_failure": null
+        }
+      ],
+      "absolute_arms": [
+        4.059013578506582,
+        4.118175656691104,
+        4.033651518940713,
+        4.056086563647635
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 4,
+      "metric": "failure",
+      "effect": "physics",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ticks": 4,
+      "metric": "failure",
+      "effect": "lr",
+      "difference": 0.0,
+      "base": 0.0,
+      "relative_difference": null,
+      "scene_seed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "seed_effects": [
+        {
+          "seed": 120301,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120302,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        },
+        {
+          "seed": 120303,
+          "difference": 0.0,
+          "base": 0.0,
+          "baseline_failure": 0.0
+        }
+      ],
+      "absolute_arms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "integrity": {
+    "status": "passed_integrity",
+    "rows": 5184,
+    "scene_cells": 432,
+    "checkpoint_hashes": {
+      "base_120301.pt": "7c062accfab4e84fa2df845dd6e8619de6adb6b6c3d9cf7cbe8c8faf1743897c",
+      "base_120302.pt": "47f17d2627b6d4893c92d483199254702e7426203861bc4cd4e6acc9091992ce",
+      "base_120303.pt": "fd1f915a2864b06e7f746f60d83f32c1a7d5d7d013f1b2dec1b3f0862f1b0059",
+      "physics_120301.pt": "863604e316854c640f2bc54b51503a8f82f032c8839eca1583c4658836b1f790",
+      "physics_120302.pt": "623c12be1c9aa770c62adf2d4a8fdc0f0677ea9d8ccfa2ba669c7e20aff253b6",
+      "physics_120303.pt": "36bc2acacbf85050bb3714887c79b004c132083ce7dfc4a06908cf613d1f42c7",
+      "lr_120301.pt": "72c0081a3f00f68efc6f50db23559be296e2808b960d79f40df008e7e06d2e92",
+      "lr_120302.pt": "4d627122f4f5ce77d98b27aac5db016475d0c0797b07d3faeea1dd01f61862af",
+      "lr_120303.pt": "dc37de5e602839582e74f1abde4f610ef355ce22bf7c6e824463956387f63350",
+      "both_120301.pt": "30d27a1c7faf6608c586935c85505c8bedf628fd0d311ddcf764816a538c50e1",
+      "both_120302.pt": "a60b45493733725b3cf7839a2fc47192e7fa044fcd9555aac1b93bd96768296e",
+      "both_120303.pt": "35af6453cd271e56a7c7bec02ae606557645a3ee69e4c5a2c72325a927258da6"
+    },
+    "scope": "unique factorial rows and paired starting state, observation schedule and process tape. Scene-level inference is conditional on fitted seeds."
+  }
+}

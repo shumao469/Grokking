@@ -1,0 +1,530 @@
+[
+  {
+    "domain": "joint_qr_jump",
+    "delay_ms": 0,
+    "tracking_rmse": {
+      "physics_mean": 0.4222223147164281,
+      "continuous_mean": 0.42072940209439785,
+      "difference": 0.0014929126220302898,
+      "relative": 0.0035483914710941196,
+      "paired_ci95": [
+        0.0011199644390268888,
+        0.0018695399785402503
+      ],
+      "primary_upper_3delay": 0.0019026903896114792,
+      "relative_upper_3delay": 0.00451829810298735,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        0.4028515996157618,
+        0.4420032009133921
+      ],
+      "continuous_abs_ci95": [
+        0.40144416282177414,
+        0.44046682740459986
+      ],
+      "backbone_differences": [
+        0.0017335442206131496,
+        0.0005570967845234826,
+        0.0021880968609542546
+      ]
+    },
+    "control_integral": {
+      "physics_mean": 12.609048642585023,
+      "continuous_mean": 12.805223873170092,
+      "difference": -0.19617523058506844,
+      "relative": -0.015319937591727775,
+      "paired_ci95": [
+        -0.21148416017556648,
+        -0.18059117845436137
+      ],
+      "primary_upper_3delay": -0.17919095138420532,
+      "relative_upper_3delay": -0.013796869130095275,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        12.006441788220377,
+        13.224769915029475
+      ],
+      "continuous_abs_ci95": [
+        12.201971143442291,
+        13.421213070644887
+      ],
+      "backbone_differences": [
+        -0.24495779326371642,
+        -0.09644348528685702,
+        -0.24712441320463205
+      ]
+    },
+    "tracking_loss": {
+      "physics_mean": 0.2847222222222222,
+      "continuous_mean": 0.2824074074074074,
+      "difference": 0.0023148148148148147,
+      "relative": 0.00819672131147541,
+      "paired_ci95": [
+        -0.0011574074074074065,
+        0.006365740740740739
+      ],
+      "primary_upper_3delay": 0.006365740740740741,
+      "relative_upper_3delay": 0.024154589371980676,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        0.22280092592592593,
+        0.3478009259259259
+      ],
+      "continuous_abs_ci95": [
+        0.2210648148148148,
+        0.3454861111111111
+      ],
+      "backbone_differences": [
+        0.006944444444444444,
+        -0.003472222222222222,
+        0.003472222222222222
+      ],
+      "any_harm_scenes": 6,
+      "discordant_scenes": 8,
+      "any_harm_exact_upper_3delay": 0.07012802862952444,
+      "risk_upper_for_example": 0.006365740740740741
+    },
+    "example_criteria": {
+      "failure_risk_lt_2pp": true,
+      "control_cost_improved_gt_1pct": true
+    }
+  },
+  {
+    "domain": "joint_qr_jump",
+    "delay_ms": 40,
+    "tracking_rmse": {
+      "physics_mean": 0.4440547449534578,
+      "continuous_mean": 0.44305639324263435,
+      "difference": 0.0009983517108234368,
+      "relative": 0.002253328754646142,
+      "paired_ci95": [
+        0.000623110433984544,
+        0.001371178723770991
+      ],
+      "primary_upper_3delay": 0.0014021954325879632,
+      "relative_upper_3delay": 0.003171275343766623,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        0.42342540897493597,
+        0.46513676889310435
+      ],
+      "continuous_abs_ci95": [
+        0.4224713005827797,
+        0.46409820142808395
+      ],
+      "backbone_differences": [
+        0.0011336767729175816,
+        0.000494983586201025,
+        0.0013663947733516982
+      ]
+    },
+    "control_integral": {
+      "physics_mean": 12.902012794319967,
+      "continuous_mean": 13.08724980140894,
+      "difference": -0.18523700708897298,
+      "relative": -0.014154005608499262,
+      "paired_ci95": [
+        -0.20109256460898883,
+        -0.16922821365109814
+      ],
+      "primary_upper_3delay": -0.16781299810776534,
+      "relative_upper_3delay": -0.01262298730899993,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        12.28350956243844,
+        13.534034551764556
+      ],
+      "continuous_abs_ci95": [
+        12.468921470862638,
+        13.718336674607327
+      ],
+      "backbone_differences": [
+        -0.2162970947785304,
+        -0.14692454396733073,
+        -0.19248938252105707
+      ]
+    },
+    "tracking_loss": {
+      "physics_mean": 0.3148148148148148,
+      "continuous_mean": 0.3113425925925926,
+      "difference": 0.003472222222222222,
+      "relative": 0.011152416356877321,
+      "paired_ci95": [
+        0.0005787037037037037,
+        0.006944444444444444
+      ],
+      "primary_upper_3delay": 0.007523148148148147,
+      "relative_upper_3delay": 0.02482269503546099,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        0.2505787037037037,
+        0.3802083333333333
+      ],
+      "continuous_abs_ci95": [
+        0.24710648148148148,
+        0.37673611111111116
+      ],
+      "backbone_differences": [
+        0.001736111111111111,
+        0.001736111111111111,
+        0.006944444444444444
+      ],
+      "any_harm_scenes": 6,
+      "discordant_scenes": 6,
+      "any_harm_exact_upper_3delay": 0.07012802862952444,
+      "risk_upper_for_example": 0.007523148148148147
+    },
+    "example_criteria": {
+      "failure_risk_lt_2pp": true,
+      "control_cost_improved_gt_1pct": true
+    }
+  },
+  {
+    "domain": "joint_qr_jump",
+    "delay_ms": 80,
+    "tracking_rmse": {
+      "physics_mean": 0.4612432648701778,
+      "continuous_mean": 0.45993380804685985,
+      "difference": 0.0013094568233179627,
+      "relative": 0.0028470549466208194,
+      "paired_ci95": [
+        0.0008846822025635568,
+        0.0017319215245655884
+      ],
+      "primary_upper_3delay": 0.0017700175136061895,
+      "relative_upper_3delay": 0.0038327474921103434,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        0.4396214071458776,
+        0.48322969330758914
+      ],
+      "continuous_abs_ci95": [
+        0.4384002789627022,
+        0.48187189071656905
+      ],
+      "backbone_differences": [
+        0.00014435717298385742,
+        0.0025145285026552545,
+        0.0012694847943147754
+      ]
+    },
+    "control_integral": {
+      "physics_mean": 13.466037963420339,
+      "continuous_mean": 13.74222907600481,
+      "difference": -0.27619111258447165,
+      "relative": -0.02009798490892039,
+      "paired_ci95": [
+        -0.29333146368853763,
+        -0.25865307954720956
+      ],
+      "primary_upper_3delay": -0.25711938555261293,
+      "relative_upper_3delay": -0.01833428005599536,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        12.825928347922483,
+        14.116361008651108
+      ],
+      "continuous_abs_ci95": [
+        13.104010967336928,
+        14.389679539334706
+      ],
+      "backbone_differences": [
+        -0.17271767272798288,
+        -0.44804833907395003,
+        -0.20780732595148108
+      ]
+    },
+    "tracking_loss": {
+      "physics_mean": 0.3576388888888889,
+      "continuous_mean": 0.3541666666666667,
+      "difference": 0.0034722222222222225,
+      "relative": 0.00980392156862745,
+      "paired_ci95": [
+        -0.0017361111111111101,
+        0.009259259259259259
+      ],
+      "primary_upper_3delay": 0.009837962962962962,
+      "relative_upper_3delay": 0.027914614121510677,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        0.29340277777777773,
+        0.42303240740740744
+      ],
+      "continuous_abs_ci95": [
+        0.28935185185185186,
+        0.42013888888888884
+      ],
+      "backbone_differences": [
+        0.0,
+        0.005208333333333333,
+        0.005208333333333333
+      ],
+      "any_harm_scenes": 10,
+      "discordant_scenes": 15,
+      "any_harm_exact_upper_3delay": 0.09752888062508741,
+      "risk_upper_for_example": 0.009837962962962962
+    },
+    "example_criteria": {
+      "failure_risk_lt_2pp": true,
+      "control_cost_improved_gt_1pct": true
+    }
+  },
+  {
+    "domain": "dynamics_switch",
+    "delay_ms": 0,
+    "tracking_rmse": {
+      "physics_mean": 0.3132854370819141,
+      "continuous_mean": 0.3146898701154934,
+      "difference": -0.0014044330335792928,
+      "relative": -0.004462911478732557,
+      "paired_ci95": [
+        -0.0016750456711273067,
+        -0.0011361100549844255
+      ],
+      "primary_upper_3delay": -0.0011140089118735208,
+      "relative_upper_3delay": -0.0035911828235613012,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        0.3044214417397426,
+        0.32242880745444047
+      ],
+      "continuous_abs_ci95": [
+        0.3057032417399128,
+        0.32398737557637086
+      ],
+      "backbone_differences": [
+        0.0009664918214150358,
+        -0.004431984855617906,
+        -0.0007478060665349959
+      ]
+    },
+    "control_integral": {
+      "physics_mean": 11.401702598331832,
+      "continuous_mean": 11.442601838082416,
+      "difference": -0.04089923975058244,
+      "relative": -0.0035742954556423202,
+      "paired_ci95": [
+        -0.05233785119995793,
+        -0.029695026572080046
+      ],
+      "primary_upper_3delay": -0.028770479857548676,
+      "relative_upper_3delay": -0.0025359874160838123,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        11.146196431972314,
+        11.662397634674699
+      ],
+      "continuous_abs_ci95": [
+        11.183514445082313,
+        11.708460031474639
+      ],
+      "backbone_differences": [
+        -0.11431749801353806,
+        -0.007485860513234698,
+        -0.000894360724974366
+      ]
+    },
+    "tracking_loss": {
+      "physics_mean": 0.005787037037037038,
+      "continuous_mean": 0.006365740740740741,
+      "difference": -0.0005787037037037037,
+      "relative": -0.0909090909090909,
+      "paired_ci95": [
+        -0.001736111111111111,
+        0.0
+      ],
+      "primary_upper_3delay": 0.0,
+      "relative_upper_3delay": null,
+      "zero_denominator_bootstrap": 2445,
+      "physics_abs_ci95": [
+        0.0,
+        0.01678240740740741
+      ],
+      "continuous_abs_ci95": [
+        0.0,
+        0.017939814814814815
+      ],
+      "backbone_differences": [
+        0.0,
+        -0.001736111111111111,
+        0.0
+      ],
+      "any_harm_scenes": 0,
+      "discordant_scenes": 1,
+      "any_harm_exact_upper_3delay": 0.021098947238317012,
+      "risk_upper_for_example": 0.021098947238317012
+    }
+  },
+  {
+    "domain": "dynamics_switch",
+    "delay_ms": 40,
+    "tracking_rmse": {
+      "physics_mean": 0.32175624540120645,
+      "continuous_mean": 0.3223849139004411,
+      "difference": -0.0006286684992346518,
+      "relative": -0.00195005557682143,
+      "paired_ci95": [
+        -0.0009340162813295646,
+        -0.00033062509741030646
+      ],
+      "primary_upper_3delay": -0.0003048091703322799,
+      "relative_upper_3delay": -0.0009658266393078886,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        0.31223738503218795,
+        0.33154696038743753
+      ],
+      "continuous_abs_ci95": [
+        0.31270637193036355,
+        0.33236114603455563
+      ],
+      "backbone_differences": [
+        0.00022913994085773032,
+        -0.0023610189340034582,
+        0.0002458734954417491
+      ]
+    },
+    "control_integral": {
+      "physics_mean": 11.27482791538337,
+      "continuous_mean": 11.306253567456821,
+      "difference": -0.03142565207344941,
+      "relative": -0.0027794929492739266,
+      "paired_ci95": [
+        -0.04264520907402,
+        -0.020256029402064214
+      ],
+      "primary_upper_3delay": -0.01930550090663584,
+      "relative_upper_3delay": -0.0017245464823878365,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        11.020623336547944,
+        11.534766386828272
+      ],
+      "continuous_abs_ci95": [
+        11.047373979830812,
+        11.57173001393918
+      ],
+      "backbone_differences": [
+        -0.07709441112791332,
+        0.01537400498783265,
+        -0.032556550080267505
+      ]
+    },
+    "tracking_loss": {
+      "physics_mean": 0.014467592592592594,
+      "continuous_mean": 0.016203703703703706,
+      "difference": -0.0017361111111111117,
+      "relative": -0.10714285714285716,
+      "paired_ci95": [
+        -0.005208333333333335,
+        0.0011574074074074065
+      ],
+      "primary_upper_3delay": 0.0011574074074074073,
+      "relative_upper_3delay": null,
+      "zero_denominator_bootstrap": 128,
+      "physics_abs_ci95": [
+        0.0023148148148148147,
+        0.03009259259259259
+      ],
+      "continuous_abs_ci95": [
+        0.003472222222222222,
+        0.03298611111111111
+      ],
+      "backbone_differences": [
+        -0.003472222222222222,
+        -0.003472222222222222,
+        0.001736111111111111
+      ],
+      "any_harm_scenes": 2,
+      "discordant_scenes": 5,
+      "any_harm_exact_upper_3delay": 0.03977959303497508,
+      "risk_upper_for_example": 0.03977959303497508
+    }
+  },
+  {
+    "domain": "dynamics_switch",
+    "delay_ms": 80,
+    "tracking_rmse": {
+      "physics_mean": 0.32484305570825545,
+      "continuous_mean": 0.32348718748176564,
+      "difference": 0.0013558682264898222,
+      "relative": 0.004191412454523411,
+      "paired_ci95": [
+        0.0008085732950652865,
+        0.001879913297519627
+      ],
+      "primary_upper_3delay": 0.001923444779840159,
+      "relative_upper_3delay": 0.006005710324155402,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        0.31508540275257696,
+        0.3349569806449093
+      ],
+      "continuous_abs_ci95": [
+        0.31359312764747826,
+        0.3337065164973494
+      ],
+      "backbone_differences": [
+        -0.0014916395965200945,
+        0.0029087481983188102,
+        0.0026504960776707357
+      ]
+    },
+    "control_integral": {
+      "physics_mean": 10.731363230739339,
+      "continuous_mean": 10.761708369154602,
+      "difference": -0.030345138415267012,
+      "relative": -0.0028197324601587216,
+      "paired_ci95": [
+        -0.040368688675200735,
+        -0.02032783425556317
+      ],
+      "primary_upper_3delay": -0.01953037930203799,
+      "relative_upper_3delay": -0.0018351248878452828,
+      "zero_denominator_bootstrap": 0,
+      "physics_abs_ci95": [
+        10.48099359566842,
+        10.988114168067806
+      ],
+      "continuous_abs_ci95": [
+        10.506083749774247,
+        11.023544106185662
+      ],
+      "backbone_differences": [
+        -0.05692722439690269,
+        0.031072928144366865,
+        -0.06518111899326513
+      ]
+    },
+    "tracking_loss": {
+      "physics_mean": 0.01909722222222222,
+      "continuous_mean": 0.015625,
+      "difference": 0.0034722222222222216,
+      "relative": 0.22222222222222218,
+      "paired_ci95": [
+        0.0,
+        0.007523148148148148
+      ],
+      "primary_upper_3delay": 0.008101851851851851,
+      "relative_upper_3delay": null,
+      "zero_denominator_bootstrap": 12,
+      "physics_abs_ci95": [
+        0.005787037037037038,
+        0.03587962962962963
+      ],
+      "continuous_abs_ci95": [
+        0.004629629629629629,
+        0.030671296296296297
+      ],
+      "backbone_differences": [
+        0.0,
+        0.006944444444444444,
+        0.003472222222222222
+      ],
+      "any_harm_scenes": 6,
+      "discordant_scenes": 7,
+      "any_harm_exact_upper_3delay": 0.07012802862952444,
+      "risk_upper_for_example": 0.008101851851851851
+    }
+  }
+]

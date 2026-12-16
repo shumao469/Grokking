@@ -1,0 +1,1249 @@
+{
+  "status": "passed",
+  "scope": "Supplemental matched default versus calibration comparison, added after calibration began and before results were viewed, using the same scenarios and six new model initializations",
+  "rows": [
+    {
+      "domain": "joint",
+      "delay_ms": 0,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "default_difference": 0.0009865964514515655,
+      "default_base": 0.0813377554087892,
+      "calibrated_difference": 0.0008462992756702993,
+      "calibrated_base": 0.07728335889056595,
+      "difference_of_differences": -0.00014029717578126606,
+      "ci_2way": [
+        -0.0015648029492611984,
+        0.0012954584948971695
+      ],
+      "per_seed": [
+        -0.0026810768852206525,
+        0.0009262861761392573,
+        0.0007288211712518465,
+        0.001757899015014429,
+        -0.0003104872866516711,
+        -0.0012632252452208052
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 0,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "default_difference": -0.002915329408315229,
+      "default_base": 0.0813377554087892,
+      "calibrated_difference": 0.00012376661400527423,
+      "calibrated_base": 0.07728335889056595,
+      "difference_of_differences": 0.0030390960223205038,
+      "ci_2way": [
+        0.0006850391312044276,
+        0.005593296998902227
+      ],
+      "per_seed": [
+        0.005849911366009312,
+        -0.00042667360343257753,
+        0.00014258140734314592,
+        0.0038768350386425305,
+        0.004960079987016226,
+        0.003831841938344391
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 0,
+      "metric": "control_integral_N2s",
+      "effect": "physics",
+      "default_difference": -3.5320189519890013,
+      "default_base": 43.29401625247897,
+      "calibrated_difference": 0.17235183316960578,
+      "calibrated_base": 9.004533655758657,
+      "difference_of_differences": 3.704370785158607,
+      "ci_2way": [
+        1.7104186441539497,
+        5.560982548070444
+      ],
+      "per_seed": [
+        5.280030639753747,
+        5.1086015143965815,
+        -0.32016677336001753,
+        1.5932280238245211,
+        6.696408745915817,
+        3.8681225604209892
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 0,
+      "metric": "control_integral_N2s",
+      "effect": "lr",
+      "default_difference": 3.612660383685279,
+      "default_base": 43.29401625247897,
+      "calibrated_difference": 0.23822163470831736,
+      "calibrated_base": 9.004533655758657,
+      "difference_of_differences": -3.374438748976962,
+      "ci_2way": [
+        -5.608361860170298,
+        -1.2446227669475989
+      ],
+      "per_seed": [
+        -1.002290820734483,
+        -4.421634721017157,
+        -5.4566227782347605,
+        -1.4535608836102172,
+        -0.2521000072411701,
+        -7.660423283023988
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 0,
+      "metric": "failed",
+      "effect": "physics",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 0,
+      "metric": "failed",
+      "effect": "lr",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 40,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "default_difference": 0.0014380085181734338,
+      "default_base": 0.08855608118519383,
+      "calibrated_difference": 0.0012211240041898744,
+      "calibrated_base": 0.0874653705006028,
+      "difference_of_differences": -0.0002168845139835592,
+      "ci_2way": [
+        -0.0015042097967604801,
+        0.0009782650802638122
+      ],
+      "per_seed": [
+        -0.002564912685936487,
+        0.0006749963808036739,
+        0.001058144438916141,
+        0.0004637905606781055,
+        -0.0006608261268427866,
+        -0.0002724996515200016
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 40,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "default_difference": -0.0026973059648553992,
+      "default_base": 0.08855608118519383,
+      "calibrated_difference": -0.0005702300661412116,
+      "calibrated_base": 0.0874653705006028,
+      "difference_of_differences": 0.0021270758987141872,
+      "ci_2way": [
+        0.00019690359462262372,
+        0.0040473258241040515
+      ],
+      "per_seed": [
+        0.003645160880782042,
+        -0.000908967334094268,
+        -0.00019060913033228718,
+        0.004258595803654465,
+        0.004894211493391204,
+        0.0010640636788839678
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 40,
+      "metric": "control_integral_N2s",
+      "effect": "physics",
+      "default_difference": -2.4090940440158928,
+      "default_base": 45.153751426965485,
+      "calibrated_difference": 0.23173042242706662,
+      "calibrated_base": 11.666801576873675,
+      "difference_of_differences": 2.640824466442959,
+      "ci_2way": [
+        0.5819754626450951,
+        4.632818475357534
+      ],
+      "per_seed": [
+        4.71325206049548,
+        3.2305232085558893,
+        -1.5301508960362646,
+        0.9885324403876566,
+        6.157529476099892,
+        2.285260509155097
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 40,
+      "metric": "control_integral_N2s",
+      "effect": "lr",
+      "default_difference": 1.888408382839694,
+      "default_base": 45.153751426965485,
+      "calibrated_difference": 0.2111711622291755,
+      "calibrated_base": 11.666801576873675,
+      "difference_of_differences": -1.6772372206105184,
+      "ci_2way": [
+        -3.6684011243718393,
+        -0.14994317968783227
+      ],
+      "per_seed": [
+        -0.289800328372595,
+        0.007042623479844551,
+        -2.239786129514707,
+        -1.345001213793901,
+        -0.03935909114522244,
+        -6.156519184316527
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 40,
+      "metric": "failed",
+      "effect": "physics",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 40,
+      "metric": "failed",
+      "effect": "lr",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 80,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "default_difference": 0.001862139946457549,
+      "default_base": 0.09937925439911593,
+      "calibrated_difference": 0.0015414143653332626,
+      "calibrated_base": 0.10149133811609251,
+      "difference_of_differences": -0.00032072558112428606,
+      "ci_2way": [
+        -0.0017780675466399502,
+        0.0008747097888840061
+      ],
+      "per_seed": [
+        -0.0008025387671981218,
+        -0.0002647019742272997,
+        0.0004902224551777762,
+        -0.002988518417846976,
+        0.0008028195470343279,
+        0.0008383636703145777
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 80,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "default_difference": -0.0023872997601617515,
+      "default_base": 0.09937925439911593,
+      "calibrated_difference": -0.0012730051284428239,
+      "calibrated_base": 0.10149133811609251,
+      "difference_of_differences": 0.0011142946317189274,
+      "ci_2way": [
+        -0.0007637524483986415,
+        0.003208785793413761
+      ],
+      "per_seed": [
+        0.00041773825125013026,
+        -0.0001966570004009562,
+        -0.0007890962554887327,
+        0.0035070579114681397,
+        0.004374883143864034,
+        -0.0006281582603790446
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 80,
+      "metric": "control_integral_N2s",
+      "effect": "physics",
+      "default_difference": -2.084612293370382,
+      "default_base": 41.73892876866554,
+      "calibrated_difference": 0.1660911864187367,
+      "calibrated_base": 15.826299890107078,
+      "difference_of_differences": 2.2507034797891188,
+      "ci_2way": [
+        0.5393055864407734,
+        4.019600830070312
+      ],
+      "per_seed": [
+        5.427691758499786,
+        0.37125359390236384,
+        1.4505591499364778,
+        3.0105913478462565,
+        4.0595600569295645,
+        -0.8154350283797357
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 80,
+      "metric": "control_integral_N2s",
+      "effect": "lr",
+      "default_difference": 1.5465567667107214,
+      "default_base": 41.73892876866554,
+      "calibrated_difference": 0.29943155781486624,
+      "calibrated_base": 15.826299890107078,
+      "difference_of_differences": -1.2471252088958553,
+      "ci_2way": [
+        -2.990966788374189,
+        0.6128143828936395
+      ],
+      "per_seed": [
+        2.4574911021485923,
+        -0.8497289945211749,
+        -4.2836814494152335,
+        -0.06985905010006967,
+        -1.3113973027604489,
+        -3.425575558726796
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 80,
+      "metric": "failed",
+      "effect": "physics",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "joint",
+      "delay_ms": 80,
+      "metric": "failed",
+      "effect": "lr",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 0,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "default_difference": 0.0033489022234307426,
+      "default_base": 0.06397235272405129,
+      "calibrated_difference": 0.0014985682911050967,
+      "calibrated_base": 0.05895437227379688,
+      "difference_of_differences": -0.001850333932325646,
+      "ci_2way": [
+        -0.004386066207154909,
+        0.0007324247275381162
+      ],
+      "per_seed": [
+        -0.006270223431048442,
+        -0.0035752916437785855,
+        -0.001327290423479602,
+        0.003054507360706657,
+        0.0005890246821043405,
+        -0.003572730138458245
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 0,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "default_difference": -0.0034748539428048836,
+      "default_base": 0.06397235272405129,
+      "calibrated_difference": 0.0010609354921485917,
+      "calibrated_base": 0.05895437227379688,
+      "difference_of_differences": 0.004535789434953476,
+      "ci_2way": [
+        0.0013281322669286592,
+        0.0075271812030766536
+      ],
+      "per_seed": [
+        0.006368667537463079,
+        0.0038499061101029386,
+        0.0020213630022845796,
+        0.006997661636245764,
+        0.007142471943733224,
+        0.0008346663798912732
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 0,
+      "metric": "control_integral_N2s",
+      "effect": "physics",
+      "default_difference": -4.681745097580503,
+      "default_base": 65.84237035098408,
+      "calibrated_difference": 0.0065008386864205125,
+      "calibrated_base": 0.4673238552127251,
+      "difference_of_differences": 4.688245936266924,
+      "ci_2way": [
+        2.694762375063535,
+        6.486316692804905
+      ],
+      "per_seed": [
+        6.989615034649209,
+        4.976017523120652,
+        0.5471178857128904,
+        2.782755430916612,
+        6.995762240010905,
+        5.838207503191274
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 0,
+      "metric": "control_integral_N2s",
+      "effect": "lr",
+      "default_difference": 9.284434170660287,
+      "default_base": 65.84237035098408,
+      "calibrated_difference": 0.015639804355809965,
+      "calibrated_base": 0.4673238552127251,
+      "difference_of_differences": -9.268794366304478,
+      "ci_2way": [
+        -11.868166334576387,
+        -6.6033881476090315
+      ],
+      "per_seed": [
+        -4.882161269147957,
+        -12.398628397232647,
+        -8.764432943601163,
+        -11.444953678546975,
+        -5.264059192493273,
+        -12.858530716804857
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 0,
+      "metric": "failed",
+      "effect": "physics",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 0,
+      "metric": "failed",
+      "effect": "lr",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 40,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "default_difference": 0.003022447584080341,
+      "default_base": 0.06503525671412456,
+      "calibrated_difference": 0.001987919197563604,
+      "calibrated_base": 0.05987415997693882,
+      "difference_of_differences": -0.0010345283865167369,
+      "ci_2way": [
+        -0.002988444839289582,
+        0.0007541024385780918
+      ],
+      "per_seed": [
+        -0.005266107216406322,
+        -0.0012928156269812257,
+        -0.0005587090330777905,
+        0.0022869067958766385,
+        0.00024082471963871984,
+        -0.0016172699581504422
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 40,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "default_difference": -0.003723819236161982,
+      "default_base": 0.06503525671412456,
+      "calibrated_difference": 0.0010760264879788,
+      "calibrated_base": 0.05987415997693882,
+      "difference_of_differences": 0.0047998457241407826,
+      "ci_2way": [
+        0.0019488587744148132,
+        0.007746591364523863
+      ],
+      "per_seed": [
+        0.006908152448632615,
+        0.0013974630394445716,
+        0.0007331138758984069,
+        0.009394353626409576,
+        0.008367701375800349,
+        0.001998289978659169
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 40,
+      "metric": "control_integral_N2s",
+      "effect": "physics",
+      "default_difference": -2.929544989698824,
+      "default_base": 70.2523810028306,
+      "calibrated_difference": 0.023075786593232568,
+      "calibrated_base": 0.607690819199621,
+      "difference_of_differences": 2.952620776292057,
+      "ci_2way": [
+        1.207198329830351,
+        4.845429794807469
+      ],
+      "per_seed": [
+        6.656389474683318,
+        3.2168021396741975,
+        0.9002478578185896,
+        1.544109830597715,
+        4.832777877472627,
+        0.565397477505892
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 40,
+      "metric": "control_integral_N2s",
+      "effect": "lr",
+      "default_difference": 6.887081099156854,
+      "default_base": 70.2523810028306,
+      "calibrated_difference": 0.0012729720491080458,
+      "calibrated_base": 0.607690819199621,
+      "difference_of_differences": -6.8858081271077465,
+      "ci_2way": [
+        -8.916487110192396,
+        -4.708448010586112
+      ],
+      "per_seed": [
+        -4.322102593891793,
+        -6.232114944669848,
+        -9.102504524015648,
+        -8.732580663162505,
+        -3.054116032680257,
+        -9.871430004226433
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 40,
+      "metric": "failed",
+      "effect": "physics",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 40,
+      "metric": "failed",
+      "effect": "lr",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 80,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "default_difference": 0.0036221331087409204,
+      "default_base": 0.06783639920539246,
+      "calibrated_difference": 0.002424017073646217,
+      "calibrated_base": 0.06263725154346553,
+      "difference_of_differences": -0.0011981160350947027,
+      "ci_2way": [
+        -0.0032819271508778202,
+        0.0005046442925901142
+      ],
+      "per_seed": [
+        -0.004263643798018082,
+        -0.000963816288945078,
+        -0.001991055323832619,
+        -0.0016343984833739507,
+        0.0016897754856425777,
+        -2.5557802041064476e-05
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 80,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "default_difference": -0.002891536404277165,
+      "default_base": 0.06783639920539246,
+      "calibrated_difference": 0.0011892824122758873,
+      "calibrated_base": 0.06263725154346553,
+      "difference_of_differences": 0.004080818816553052,
+      "ci_2way": [
+        0.0011736363567593604,
+        0.0073974905929821986
+      ],
+      "per_seed": [
+        0.004459237849503377,
+        0.0010619684818534488,
+        2.0341200713324288e-05,
+        0.007181301594839123,
+        0.010321175715716288,
+        0.0014408880566927518
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 80,
+      "metric": "control_integral_N2s",
+      "effect": "physics",
+      "default_difference": -2.635223532611501,
+      "default_base": 58.659312032116844,
+      "calibrated_difference": 0.03362648902579362,
+      "calibrated_base": 0.8166188528034068,
+      "difference_of_differences": 2.668850021637295,
+      "ci_2way": [
+        -0.3946979808992073,
+        5.791635401175143
+      ],
+      "per_seed": [
+        9.174328924270135,
+        0.7324187690731877,
+        4.396745927272128,
+        1.3023980410182618,
+        3.699741697830914,
+        -3.292533229640858
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 80,
+      "metric": "control_integral_N2s",
+      "effect": "lr",
+      "default_difference": 7.009684648504391,
+      "default_base": 58.659312032116844,
+      "calibrated_difference": -0.01795366529622403,
+      "calibrated_base": 0.8166188528034068,
+      "difference_of_differences": -7.027638313800613,
+      "ci_2way": [
+        -9.593470633412075,
+        -4.43372533447322
+      ],
+      "per_seed": [
+        -3.109734901478396,
+        -3.726170380179081,
+        -11.448345636689227,
+        -10.055054930253826,
+        -5.1001327517060355,
+        -8.726391282497124
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 80,
+      "metric": "failed",
+      "effect": "physics",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "dynamics",
+      "delay_ms": 80,
+      "metric": "failed",
+      "effect": "lr",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 0,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "default_difference": 0.00026648198933346926,
+      "default_base": 0.07606963122620819,
+      "calibrated_difference": 0.0009085275578137844,
+      "calibrated_base": 0.07236731623757181,
+      "difference_of_differences": 0.0006420455684803151,
+      "ci_2way": [
+        -0.0009713698331289668,
+        0.0023247509051701207
+      ],
+      "per_seed": [
+        -0.002523611032175198,
+        0.0026152000185103853,
+        -6.927978390456707e-05,
+        0.0025835073503049522,
+        0.0005712244215078725,
+        0.0006752324366384458
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 0,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "default_difference": -0.0006854150083691462,
+      "default_base": 0.07606963122620819,
+      "calibrated_difference": 0.0004384736053484498,
+      "calibrated_base": 0.07236731623757181,
+      "difference_of_differences": 0.001123888613717596,
+      "ci_2way": [
+        -0.002325826898092293,
+        0.0043414758528579605
+      ],
+      "per_seed": [
+        0.004951680493764769,
+        -0.0038915972740720876,
+        -0.0008490989945773945,
+        0.004221288160721479,
+        0.004729260765007653,
+        -0.002418201468538842
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 0,
+      "metric": "control_integral_N2s",
+      "effect": "physics",
+      "default_difference": -3.344239182971275,
+      "default_base": 44.23499537821593,
+      "calibrated_difference": 0.16189535749419293,
+      "calibrated_base": 8.524480112868563,
+      "difference_of_differences": 3.506134540465468,
+      "ci_2way": [
+        1.3366949813329847,
+        5.428164604852008
+      ],
+      "per_seed": [
+        5.043832860102195,
+        5.935230478265182,
+        -1.0208713473222961,
+        1.3508835528735232,
+        5.937212208481277,
+        3.7905194903929256
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 0,
+      "metric": "control_integral_N2s",
+      "effect": "lr",
+      "default_difference": 3.7791814592687225,
+      "default_base": 44.23499537821593,
+      "calibrated_difference": 0.21450906876928613,
+      "calibrated_base": 8.524480112868563,
+      "difference_of_differences": -3.5646723904994366,
+      "ci_2way": [
+        -6.016078151790345,
+        -1.2229252322684807
+      ],
+      "per_seed": [
+        -1.4941879013930803,
+        -4.846640176790518,
+        -5.543907805196368,
+        -1.3836072971771927,
+        0.17364447607997377,
+        -8.293335638519428
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 0,
+      "metric": "failed",
+      "effect": "physics",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 0,
+      "metric": "failed",
+      "effect": "lr",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 40,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "default_difference": 0.0008861650047649419,
+      "default_base": 0.08138909242404538,
+      "calibrated_difference": 0.0012566304043049805,
+      "calibrated_base": 0.0768659236351048,
+      "difference_of_differences": 0.0003704653995400385,
+      "ci_2way": [
+        -0.0013655565416956401,
+        0.0019592972227756955
+      ],
+      "per_seed": [
+        -0.0031120768610187707,
+        0.001665106654172054,
+        0.002190385214926972,
+        0.0017272695457048095,
+        -0.0006667769983684552,
+        0.0004188848418236203
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 40,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "default_difference": -0.0018481467545823885,
+      "default_base": 0.08138909242404538,
+      "calibrated_difference": 3.876560122324564e-05,
+      "calibrated_base": 0.0768659236351048,
+      "difference_of_differences": 0.001886912355805634,
+      "ci_2way": [
+        -0.001032549046980035,
+        0.004720459208037214
+      ],
+      "per_seed": [
+        0.004640711170035227,
+        -0.002533191104155209,
+        -0.0015727372688370857,
+        0.004668770557147898,
+        0.006192927812567083,
+        -7.50070319241061e-05
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 40,
+      "metric": "control_integral_N2s",
+      "effect": "physics",
+      "default_difference": -2.512364181990923,
+      "default_base": 47.31131624281039,
+      "calibrated_difference": 0.2197419938104879,
+      "calibrated_base": 10.946503794384746,
+      "difference_of_differences": 2.7321061758014107,
+      "ci_2way": [
+        0.09100355516398007,
+        5.24651927281453
+      ],
+      "per_seed": [
+        5.329460930023631,
+        4.548018199238662,
+        -2.1902742258444623,
+        -0.6314413985381929,
+        6.655037023444991,
+        2.681836526483831
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 40,
+      "metric": "control_integral_N2s",
+      "effect": "lr",
+      "default_difference": 1.526453842013612,
+      "default_base": 47.31131624281039,
+      "calibrated_difference": 0.17177776331632943,
+      "calibrated_base": 10.946503794384746,
+      "difference_of_differences": -1.3546760786972827,
+      "ci_2way": [
+        -3.5752548360913536,
+        0.32566130682327643
+      ],
+      "per_seed": [
+        -0.8178205062431666,
+        1.1915032263170398,
+        -1.1232141937035307,
+        -1.3846525991063159,
+        0.27476109342574384,
+        -6.268633492873465
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 40,
+      "metric": "failed",
+      "effect": "physics",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 40,
+      "metric": "failed",
+      "effect": "lr",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 80,
+      "metric": "tracking_rmse_m",
+      "effect": "physics",
+      "default_difference": 0.0005340694688900951,
+      "default_base": 0.08347651431042918,
+      "calibrated_difference": 0.0014253893888343794,
+      "calibrated_base": 0.08166874102869469,
+      "difference_of_differences": 0.0008913199199442843,
+      "ci_2way": [
+        -0.0006268555519095397,
+        0.0024861625697994516
+      ],
+      "per_seed": [
+        0.00012998670812855808,
+        0.0004596139876356933,
+        0.0014956349632780951,
+        -0.0012567294734379837,
+        0.0016559696003463093,
+        0.002863443733715034
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 80,
+      "metric": "tracking_rmse_m",
+      "effect": "lr",
+      "default_difference": -0.0007683450423773583,
+      "default_base": 0.08347651431042918,
+      "calibrated_difference": 0.00023034335200271337,
+      "calibrated_base": 0.08166874102869469,
+      "difference_of_differences": 0.0009986883943800717,
+      "ci_2way": [
+        -0.0012889268779585146,
+        0.0034680704142302093
+      ],
+      "per_seed": [
+        0.0011055469713102996,
+        -0.0007822273885285525,
+        -0.0031783659254668497,
+        0.003632304033780028,
+        0.003795871223017743,
+        0.00141900145216776
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 80,
+      "metric": "control_integral_N2s",
+      "effect": "physics",
+      "default_difference": -2.1318831335809336,
+      "default_base": 42.58092101847539,
+      "calibrated_difference": 0.16259260212095394,
+      "calibrated_base": 14.63786331625594,
+      "difference_of_differences": 2.2944757357018872,
+      "ci_2way": [
+        0.34388190226132426,
+        4.518249639264117
+      ],
+      "per_seed": [
+        6.9229939961552835,
+        0.2620170123275638,
+        1.0303404200448463,
+        2.821375859882019,
+        3.7143658579861865,
+        -0.9842387321845724
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 80,
+      "metric": "control_integral_N2s",
+      "effect": "lr",
+      "default_difference": 1.0050771861377585,
+      "default_base": 42.58092101847539,
+      "calibrated_difference": 0.23322936099850652,
+      "calibrated_base": 14.63786331625594,
+      "difference_of_differences": -0.7718478251392518,
+      "ci_2way": [
+        -2.8404404963399323,
+        1.2914261917757384
+      ],
+      "per_seed": [
+        3.157589323819815,
+        0.2997031029693079,
+        -4.386550031246219,
+        0.35853748114010814,
+        -0.4375162470306209,
+        -3.6228505804879023
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 80,
+      "metric": "failed",
+      "effect": "physics",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "domain": "sensor",
+      "delay_ms": 80,
+      "metric": "failed",
+      "effect": "lr",
+      "default_difference": 0.0,
+      "default_base": 0.0,
+      "calibrated_difference": 0.0,
+      "calibrated_base": 0.0,
+      "difference_of_differences": 0.0,
+      "ci_2way": [
+        0.0,
+        0.0
+      ],
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "uncalibrated_count": 20736
+}

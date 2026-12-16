@@ -1,5 +1,7 @@
 # Grokking
 
+The [strategy updates](strategy_updates/README.md) include the fixed-step update-schedule experiment, paired results from cart-pole and Reacher, and scripts for recalculating the cross-task contrasts.
+
 Six training strategies for studying temporal generalization in a simulated robotic state observer. The experiment compares learning curves and paired closed-loop tracking, control effort and tracking-loss outcomes.
 
 ## Workflow
